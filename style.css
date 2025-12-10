@@ -1,0 +1,181 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap");
+
+
+body {
+    background-image: url("pozadina1.jpg");
+    background-size: cover;               
+    background-position: center;
+    background-attachment: fixed;         
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-weight: bold;
+}
+
+
+header {
+    color: white;
+    padding: 5px 20px;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.75);
+    background: rgba(0,0,0,0.5);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: normal;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 1.5rem;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #eeeeee;
+}
+
+
+#hero {
+    padding: 120px 20px;
+    text-align: center;
+    background: rgba(0,0,0,0.55);
+    margin: 30px auto;
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.7);
+}
+
+#hero h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+#hero p {
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+}
+
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+section {
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 900px;
+    border-radius: 15px;
+    background-color: rgba(0,0,0,0.55);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.8);
+    text-align: center;
+}
+
+p {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    font-size: 1.1rem;
+    margin: 8px 0;
+    padding: 8px;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+ul li:hover {
+    background: rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+}
+
+
+.testimonial {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    font-style: italic;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.6);
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: rgba(255,255,255,0.15);
+    color: white;
+    border-radius: 10px;
+    margin-top: 10px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: rgba(255,255,255,0.3);
+    transform: scale(1.05);
+}
+
+
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.6);
+    box-shadow: 0px -10px 20px rgba(0,0,0,0.75);
+}
+
+footer p {
+    color: white;
+    margin: 5px 0;
+}
+
+
+@media screen and (max-width: 767px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav .menu {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    p, li {
+        font-size: 1rem;
+    }
+
+    #hero {
+        padding: 60px 20px;
+    }
+
+    .btn {
+        font-size: 1rem;
+        padding: 10px 20px;
+    }
+}
